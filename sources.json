@@ -1,0 +1,1699 @@
+{
+ "version": 1,
+ "generated_at": "2026-12-23T15:10:00+08:00",
+ "note": "TIANSHU 輿情蒐報引擎來源設定（廣面情蒐：全量抓取、不按主題篩選）。來源皆於 2026-12-23 實測 HTTP 200；無 RSS 的媒體以 Google News site: 補漏。",
+ "sources": [
+  {
+   "id": "cnyes",
+   "name": "鉅亨網",
+   "type": "rss",
+   "url": "https://feeds.feedburner.com/cnyes",
+   "enabled": true,
+   "weight": 1.0,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "cnyes_api_tw_stock",
+   "name": "鉅亨網 台股 API",
+   "type": "api",
+   "url": "https://news.cnyes.com/api/v3/news/category/tw_stock?limit=30",
+   "enabled": true,
+   "weight": 1.0,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "cnyes_api_headline",
+   "name": "鉅亨網 頭條 API",
+   "type": "api",
+   "url": "https://news.cnyes.com/api/v3/news/category/headline?limit=30",
+   "enabled": true,
+   "weight": 1.0,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "cnyes_api_us_stock",
+   "name": "鉅亨網 美股 API",
+   "type": "api",
+   "url": "https://news.cnyes.com/api/v3/news/category/us_stock?limit=30",
+   "enabled": true,
+   "weight": 0.9,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "cna_finance",
+   "name": "中央社 財經",
+   "type": "rss",
+   "url": "https://feeds.feedburner.com/rsscna/finance",
+   "enabled": true,
+   "weight": 1.0,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "cna_politics",
+   "name": "中央社 政治",
+   "type": "rss",
+   "url": "https://feeds.feedburner.com/rsscna/politics",
+   "enabled": true,
+   "weight": 0.8,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "cna_health",
+   "name": "中央社 健康",
+   "type": "rss",
+   "url": "https://feeds.feedburner.com/rsscna/health",
+   "enabled": true,
+   "weight": 0.7,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "cna_mainland",
+   "name": "中央社 兩岸",
+   "type": "rss",
+   "url": "https://feeds.feedburner.com/rsscna/mainland",
+   "enabled": true,
+   "weight": 0.8,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "cna_culture",
+   "name": "中央社 文化",
+   "type": "rss",
+   "url": "https://feeds.feedburner.com/rsscna/culture",
+   "enabled": true,
+   "weight": 0.6,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "cna_sport",
+   "name": "中央社 運動",
+   "type": "rss",
+   "url": "https://feeds.feedburner.com/rsscna/sport",
+   "enabled": true,
+   "weight": 0.5,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "ltn_business",
+   "name": "自由時報 財經",
+   "type": "rss",
+   "url": "https://news.ltn.com.tw/rss/business.xml",
+   "enabled": true,
+   "weight": 0.9,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "ltn_all",
+   "name": "自由時報 全部",
+   "type": "rss",
+   "url": "https://news.ltn.com.tw/rss/all.xml",
+   "enabled": true,
+   "weight": 0.9,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "ltn_society",
+   "name": "自由時報 社會",
+   "type": "rss",
+   "url": "https://news.ltn.com.tw/rss/society.xml",
+   "enabled": true,
+   "weight": 0.7,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "ltn_politics",
+   "name": "自由時報 政治",
+   "type": "rss",
+   "url": "https://news.ltn.com.tw/rss/politics.xml",
+   "enabled": true,
+   "weight": 0.7,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "ltn_world",
+   "name": "自由時報 國際",
+   "type": "rss",
+   "url": "https://news.ltn.com.tw/rss/world.xml",
+   "enabled": true,
+   "weight": 0.7,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "ltn_life",
+   "name": "自由時報 生活",
+   "type": "rss",
+   "url": "https://news.ltn.com.tw/rss/life.xml",
+   "enabled": true,
+   "weight": 0.6,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "ltn_sports",
+   "name": "自由時報 運動",
+   "type": "rss",
+   "url": "https://news.ltn.com.tw/rss/sports.xml",
+   "enabled": true,
+   "weight": 0.5,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "ltn_opinion",
+   "name": "自由時報 評論",
+   "type": "rss",
+   "url": "https://news.ltn.com.tw/rss/opinion.xml",
+   "enabled": true,
+   "weight": 0.6,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "udn_finance",
+   "name": "聯合新聞網 財經",
+   "type": "rss",
+   "url": "https://udn.com/rssfeed/news/2/6649?ch=news",
+   "enabled": true,
+   "weight": 0.9,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "udn_industry",
+   "name": "聯合新聞網 產業",
+   "type": "rss",
+   "url": "https://udn.com/rssfeed/news/2/6638?ch=news",
+   "enabled": true,
+   "weight": 0.9,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "udn_tech",
+   "name": "聯合新聞網 科技",
+   "type": "rss",
+   "url": "https://udn.com/rssfeed/news/2/7235?ch=news",
+   "enabled": true,
+   "weight": 0.8,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "udn_world",
+   "name": "聯合新聞網 國際",
+   "type": "rss",
+   "url": "https://udn.com/rssfeed/news/2/6641?ch=news",
+   "enabled": true,
+   "weight": 0.7,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "udn_society",
+   "name": "聯合新聞網 社會",
+   "type": "rss",
+   "url": "https://udn.com/rssfeed/news/2/6643?ch=news",
+   "enabled": true,
+   "weight": 0.7,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "udn_breaking",
+   "name": "聯合新聞網 即時",
+   "type": "rss",
+   "url": "https://udn.com/rssfeed/news/2/6639?ch=news",
+   "enabled": true,
+   "weight": 0.8,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "money_udn",
+   "name": "經濟日報",
+   "type": "rss",
+   "url": "https://money.udn.com/rssfeed/news/1001?type=129",
+   "enabled": true,
+   "weight": 0.9,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "yahoo_stock",
+   "name": "Yahoo 奇摩股市",
+   "type": "rss",
+   "url": "https://tw.stock.yahoo.com/rss",
+   "enabled": true,
+   "weight": 0.9,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "yahoo_finance",
+   "name": "Yahoo 奇摩財經",
+   "type": "rss",
+   "url": "https://tw.news.yahoo.com/rss/finance",
+   "enabled": true,
+   "weight": 0.9,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "yahoo_all",
+   "name": "Yahoo 奇摩新聞",
+   "type": "rss",
+   "url": "https://tw.news.yahoo.com/rss/",
+   "enabled": true,
+   "weight": 0.8,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "wealth",
+   "name": "財訊",
+   "type": "rss",
+   "url": "https://www.wealth.com.tw/rss",
+   "enabled": true,
+   "weight": 0.8,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "rti",
+   "name": "中央廣播電台",
+   "type": "rss",
+   "url": "https://www.rti.org.tw/rss/",
+   "enabled": true,
+   "weight": 0.8,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "ettoday_finance",
+   "name": "ETtoday 財經",
+   "type": "rss",
+   "url": "https://feeds.feedburner.com/ettoday/finance",
+   "enabled": true,
+   "weight": 0.9,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "technews",
+   "name": "TechNews 科技新報",
+   "type": "rss",
+   "url": "https://technews.tw/feed/",
+   "enabled": true,
+   "weight": 0.9,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "ithome",
+   "name": "iThome",
+   "type": "rss",
+   "url": "https://www.ithome.com.tw/rss",
+   "enabled": true,
+   "weight": 0.8,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "ithome_news",
+   "name": "iThome 新聞",
+   "type": "rss",
+   "url": "https://www.ithome.com.tw/rss/news",
+   "enabled": true,
+   "weight": 0.8,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "cool3c",
+   "name": "Cool3c",
+   "type": "rss",
+   "url": "https://www.cool3c.com/rss",
+   "enabled": true,
+   "weight": 0.7,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "kocpc",
+   "name": "電腦王阿達",
+   "type": "rss",
+   "url": "https://www.kocpc.com.tw/feed",
+   "enabled": true,
+   "weight": 0.6,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "eettaiwan",
+   "name": "EETTaiwan",
+   "type": "rss",
+   "url": "https://www.eettaiwan.com/feed/",
+   "enabled": true,
+   "weight": 0.7,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "mashdigi",
+   "name": "Mashdigi",
+   "type": "rss",
+   "url": "https://mashdigi.com/feed",
+   "enabled": true,
+   "weight": 0.6,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "stockfeel",
+   "name": "股感知識庫",
+   "type": "rss",
+   "url": "https://www.stockfeel.com.tw/feed",
+   "enabled": true,
+   "weight": 0.7,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "mr_market",
+   "name": "市場先生",
+   "type": "rss",
+   "url": "https://rich01.com/feed",
+   "enabled": true,
+   "weight": 0.6,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "blocktempo",
+   "name": "動區 BlockTempo",
+   "type": "rss",
+   "url": "https://www.blocktempo.com/feed/",
+   "enabled": true,
+   "weight": 0.6,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "abmedia",
+   "name": "鏈新聞 ABMedia",
+   "type": "rss",
+   "url": "https://abmedia.io/feed",
+   "enabled": true,
+   "weight": 0.6,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "medium_twstock",
+   "name": "Medium 台股",
+   "type": "rss",
+   "url": "https://medium.com/feed/tag/taiwan-stock",
+   "enabled": true,
+   "weight": 0.4,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "substack_economist",
+   "name": "Economist Substack",
+   "type": "rss",
+   "url": "https://economist.substack.com/feed",
+   "enabled": true,
+   "weight": 0.4,
+   "lang": "en"
+  },
+  {
+   "id": "gnews_home",
+   "name": "Google News 台灣頭條",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.9,
+   "lang": "zh-TW",
+   "url": "https://news.google.com/rss?hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+  },
+  {
+   "id": "gnews_business",
+   "name": "Google News 台灣財經",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.9,
+   "lang": "zh-TW",
+   "url": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+  },
+  {
+   "id": "gnews_tech",
+   "name": "Google News 台灣科技",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.8,
+   "lang": "zh-TW",
+   "url": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+  },
+  {
+   "id": "gnews_world",
+   "name": "Google News 台灣國際",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.8,
+   "lang": "zh-TW",
+   "url": "https://news.google.com/rss/headlines/section/topic/WORLD?hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+  },
+  {
+   "id": "gnews_nation",
+   "name": "Google News 台灣國內",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.8,
+   "lang": "zh-TW",
+   "url": "https://news.google.com/rss/headlines/section/topic/NATION?hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+  },
+  {
+   "id": "gnews_health",
+   "name": "Google News 台灣健康",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.6,
+   "lang": "zh-TW",
+   "url": "https://news.google.com/rss/headlines/section/topic/HEALTH?hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+  },
+  {
+   "id": "gnews_science",
+   "name": "Google News 台灣科學",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.6,
+   "lang": "zh-TW",
+   "url": "https://news.google.com/rss/headlines/section/topic/SCIENCE?hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+  },
+  {
+   "id": "gnews_sports",
+   "name": "Google News 台灣運動",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.4,
+   "lang": "zh-TW",
+   "url": "https://news.google.com/rss/headlines/section/topic/SPORTS?hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+  },
+  {
+   "id": "gnews_entertainment",
+   "name": "Google News 台灣娛樂",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.4,
+   "lang": "zh-TW",
+   "url": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+  },
+  {
+   "id": "gnews_en_business",
+   "name": "Google News US Business",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.8,
+   "lang": "en",
+   "url": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en"
+  },
+  {
+   "id": "gnews_en_tech",
+   "name": "Google News US Technology",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.8,
+   "lang": "en",
+   "url": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=en-US&gl=US&ceid=US:en"
+  },
+  {
+   "id": "gnews_jp_business",
+   "name": "Google News 日本 Business",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.5,
+   "lang": "ja",
+   "url": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=ja&gl=JP&ceid=JP:ja"
+  },
+  {
+   "id": "gnews_sg_business",
+   "name": "Google News 新加坡 Business",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.5,
+   "lang": "en",
+   "url": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-SG&gl=SG&ceid=SG:en"
+  },
+  {
+   "id": "gnews_hk_twstock",
+   "name": "Google News 香港（台股）",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.5,
+   "lang": "zh-TW",
+   "url": "https://news.google.com/rss/search?q=%E5%8F%B0%E8%82%A1&hl=zh-HK&gl=HK&ceid=HK:zh-Hant"
+  },
+  {
+   "id": "gnews_cn_twstock",
+   "name": "Google News 中國（台股）",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.5,
+   "lang": "zh-CN",
+   "url": "https://news.google.com/rss/search?q=%E5%8F%B0%E8%82%A1&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+  },
+  {
+   "id": "gns_ctee",
+   "name": "Google News：工商時報",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.9,
+   "lang": "zh-TW",
+   "query": "site:ctee.com.tw"
+  },
+  {
+   "id": "gns_money_udn",
+   "name": "Google News：經濟日報",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.8,
+   "lang": "zh-TW",
+   "query": "site:money.udn.com"
+  },
+  {
+   "id": "gns_bnext",
+   "name": "Google News：數位時代",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.8,
+   "lang": "zh-TW",
+   "query": "site:bnext.com.tw"
+  },
+  {
+   "id": "gns_chinatimes",
+   "name": "Google News：中時新聞網",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.8,
+   "lang": "zh-TW",
+   "query": "site:chinatimes.com"
+  },
+  {
+   "id": "gns_mirrormedia",
+   "name": "Google News：鏡週刊",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.7,
+   "lang": "zh-TW",
+   "query": "site:mirrormedia.mg"
+  },
+  {
+   "id": "gns_storm",
+   "name": "Google News：風傳媒",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.7,
+   "lang": "zh-TW",
+   "query": "site:storm.mg"
+  },
+  {
+   "id": "gns_newtalk",
+   "name": "Google News：新頭殼",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.7,
+   "lang": "zh-TW",
+   "query": "site:newtalk.tw"
+  },
+  {
+   "id": "gns_upmedia",
+   "name": "Google News：上報",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.7,
+   "lang": "zh-TW",
+   "query": "site:upmedia.mg"
+  },
+  {
+   "id": "gns_businesstoday",
+   "name": "Google News：今周刊",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.8,
+   "lang": "zh-TW",
+   "query": "site:businesstoday.com.tw"
+  },
+  {
+   "id": "gns_businessweekly",
+   "name": "Google News：商業周刊",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.8,
+   "lang": "zh-TW",
+   "query": "site:businessweekly.com.tw"
+  },
+  {
+   "id": "gns_gvm",
+   "name": "Google News：遠見",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.7,
+   "lang": "zh-TW",
+   "query": "site:gvm.com.tw"
+  },
+  {
+   "id": "gns_cw",
+   "name": "Google News：天下雜誌",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.7,
+   "lang": "zh-TW",
+   "query": "site:cw.com.tw"
+  },
+  {
+   "id": "gns_wealth_site",
+   "name": "Google News：財訊（站台）",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.7,
+   "lang": "zh-TW",
+   "query": "site:wealth.com.tw"
+  },
+  {
+   "id": "gns_inside",
+   "name": "Google News：INSIDE",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.7,
+   "lang": "zh-TW",
+   "query": "site:inside.com.tw"
+  },
+  {
+   "id": "gns_techbang",
+   "name": "Google News：T客邦",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.6,
+   "lang": "zh-TW",
+   "query": "site:techbang.com"
+  },
+  {
+   "id": "gns_digitimes",
+   "name": "Google News：DIGITIMES",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.8,
+   "lang": "zh-TW",
+   "query": "site:digitimes.com.tw"
+  },
+  {
+   "id": "gns_statementdog",
+   "name": "Google News：財報狗",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.7,
+   "lang": "zh-TW",
+   "query": "site:statementdog.com"
+  },
+  {
+   "id": "gns_mobile01",
+   "name": "Google News：Mobile01",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.5,
+   "lang": "zh-TW",
+   "query": "site:mobile01.com"
+  },
+  {
+   "id": "gns_dcard",
+   "name": "Google News：Dcard",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.5,
+   "lang": "zh-TW",
+   "query": "site:dcard.tw"
+  },
+  {
+   "id": "gns_threads",
+   "name": "Google News：Threads",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.5,
+   "lang": "zh-TW",
+   "query": "site:threads.net"
+  },
+  {
+   "id": "gns_x",
+   "name": "Google News：X／Twitter",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.5,
+   "lang": "zh-TW",
+   "query": "site:x.com"
+  },
+  {
+   "id": "gns_facebook",
+   "name": "Google News：Facebook",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.4,
+   "lang": "zh-TW",
+   "query": "site:facebook.com"
+  },
+  {
+   "id": "gns_youtube",
+   "name": "Google News：YouTube",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.5,
+   "lang": "zh-TW",
+   "query": "site:youtube.com"
+  },
+  {
+   "id": "gns_ptt_site",
+   "name": "Google News：PTT",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.5,
+   "lang": "zh-TW",
+   "query": "site:ptt.cc"
+  },
+  {
+   "id": "gns_hk01",
+   "name": "Google News：香港 HK01",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.4,
+   "lang": "zh-TW",
+   "query": "site:hk01.com"
+  },
+  {
+   "id": "gns_hket",
+   "name": "Google News：香港經濟日報",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.4,
+   "lang": "zh-TW",
+   "query": "site:hket.com"
+  },
+  {
+   "id": "gns_mingpao",
+   "name": "Google News：明報",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.4,
+   "lang": "zh-TW",
+   "query": "site:mingpao.com"
+  },
+  {
+   "id": "gnq_twstock",
+   "name": "Google News：台股",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.6,
+   "lang": "zh-TW",
+   "query": "台股"
+  },
+  {
+   "id": "gnq_tsmc",
+   "name": "Google News：台積電",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.6,
+   "lang": "zh-TW",
+   "query": "台積電"
+  },
+  {
+   "id": "gnq_rate_hike",
+   "name": "Google News：升息",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.6,
+   "lang": "zh-TW",
+   "query": "升息"
+  },
+  {
+   "id": "gnq_rate_cut",
+   "name": "Google News：降息",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.6,
+   "lang": "zh-TW",
+   "query": "降息"
+  },
+  {
+   "id": "gnq_tariff",
+   "name": "Google News：關稅",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.6,
+   "lang": "zh-TW",
+   "query": "關稅"
+  },
+  {
+   "id": "gnq_quake",
+   "name": "Google News：地震",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.6,
+   "lang": "zh-TW",
+   "query": "地震"
+  },
+  {
+   "id": "gnq_typhoon",
+   "name": "Google News：颱風",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.6,
+   "lang": "zh-TW",
+   "query": "颱風"
+  },
+  {
+   "id": "gnq_blackout",
+   "name": "Google News：停電",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.6,
+   "lang": "zh-TW",
+   "query": "停電"
+  },
+  {
+   "id": "gnq_oil",
+   "name": "Google News：油價",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.6,
+   "lang": "zh-TW",
+   "query": "油價"
+  },
+  {
+   "id": "gnq_fx",
+   "name": "Google News：匯率",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.6,
+   "lang": "zh-TW",
+   "query": "匯率"
+  },
+  {
+   "id": "yt_TVBS_NEWS",
+   "name": "TVBS NEWS",
+   "type": "youtube_rss",
+   "channel_id": "UC5nwNW4KdC0SzrhF9BXEYOQ",
+   "enabled": true,
+   "weight": 0.7,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "yt_TVBS_財經",
+   "name": "TVBS 財經",
+   "type": "youtube_rss",
+   "channel_id": "UCYDaGPmMfSXViITpPYDKIcw",
+   "enabled": true,
+   "weight": 0.7,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "yt_東森新聞_CH51",
+   "name": "東森新聞 CH51",
+   "type": "youtube_rss",
+   "channel_id": "UCR3asjvr_WAaxwJYEDV_Bfw",
+   "enabled": true,
+   "weight": 0.7,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "yt_東森財經_57",
+   "name": "東森財經 57",
+   "type": "youtube_rss",
+   "channel_id": "UCuzqko_GKcj9922M1gUo__w",
+   "enabled": true,
+   "weight": 0.7,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "yt_三立新聞網_SETN",
+   "name": "三立新聞網 SETN",
+   "type": "youtube_rss",
+   "channel_id": "UCIU8ha-NHmLjtUwU7dFiXUA",
+   "enabled": true,
+   "weight": 0.7,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "yt_民視新聞網",
+   "name": "民視新聞網",
+   "type": "youtube_rss",
+   "channel_id": "UC2VmWn8dAqkzlQqvy02E1PA",
+   "enabled": true,
+   "weight": 0.7,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "yt_中天新聞",
+   "name": "中天新聞",
+   "type": "youtube_rss",
+   "channel_id": "UCpu3bemTQwAU8PqM4kJdoEQ",
+   "enabled": true,
+   "weight": 0.7,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "yt_年代新聞_CH50",
+   "name": "年代新聞 CH50",
+   "type": "youtube_rss",
+   "channel_id": "UCHBv5vSp3pETSLq8oWTsmqA",
+   "enabled": true,
+   "weight": 0.6,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "yt_壹電視_NEXT_TV",
+   "name": "壹電視 NEXT TV",
+   "type": "youtube_rss",
+   "channel_id": "UC6hWBu1hfbNNk8Yeokd5aZQ",
+   "enabled": true,
+   "weight": 0.6,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "yt_華視新聞_CH52",
+   "name": "華視新聞 CH52",
+   "type": "youtube_rss",
+   "channel_id": "UCDCJyLpbfgeVE9iZiEam-Kg",
+   "enabled": true,
+   "weight": 0.6,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "yt_公視新聞網",
+   "name": "公視新聞網",
+   "type": "youtube_rss",
+   "channel_id": "UCexpzYDEnfmAvPSfG4xbcjA",
+   "enabled": true,
+   "weight": 0.6,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "yt_寰宇新聞",
+   "name": "寰宇新聞",
+   "type": "youtube_rss",
+   "channel_id": "UCp2f7tGJGN6R9Muxipem8Nw",
+   "enabled": true,
+   "weight": 0.6,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "yt_寰宇財經",
+   "name": "寰宇財經",
+   "type": "youtube_rss",
+   "channel_id": "UCSZwcE1d1SAGyc1yvQGSOjQ",
+   "enabled": true,
+   "weight": 0.6,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "yt_台視新聞",
+   "name": "台視新聞",
+   "type": "youtube_rss",
+   "channel_id": "UC8ROUUjHzEQm-ndb69CX8Ww",
+   "enabled": true,
+   "weight": 0.6,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "yt_股癌_Gooaye",
+   "name": "股癌 Gooaye",
+   "type": "youtube_rss",
+   "channel_id": "UC23rnlQU_qE3cec9x709peA",
+   "enabled": true,
+   "weight": 0.6,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "yt_財經_M_平方",
+   "name": "財經 M 平方",
+   "type": "youtube_rss",
+   "channel_id": "UC6LU7FUBvbFCh_cQasrHZ_Q",
+   "enabled": true,
+   "weight": 0.6,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "yt_游庭皓的財經皓角",
+   "name": "游庭皓的財經皓角",
+   "type": "youtube_rss",
+   "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
+   "enabled": true,
+   "weight": 0.6,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "yt_M_觀點",
+   "name": "M 觀點",
+   "type": "youtube_rss",
+   "channel_id": "UCT3uWFvKLVpRnEealmRwvrw",
+   "enabled": true,
+   "weight": 0.6,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "yt_TechNews_科技新報",
+   "name": "TechNews 科技新報",
+   "type": "youtube_rss",
+   "channel_id": "UCmRq5PBq7c38aiKRNRVl1ZA",
+   "enabled": true,
+   "weight": 0.6,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "yt_數位時代",
+   "name": "數位時代",
+   "type": "youtube_rss",
+   "channel_id": "UCEM0RnhFSxmk1vNQdNThYKQ",
+   "enabled": true,
+   "weight": 0.6,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "yt_INSIDE",
+   "name": "INSIDE",
+   "type": "youtube_rss",
+   "channel_id": "UC5MwBnaH11q1nO2r4hiv5BQ",
+   "enabled": true,
+   "weight": 0.6,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "yt_PanSci_泛科學",
+   "name": "PanSci 泛科學",
+   "type": "youtube_rss",
+   "channel_id": "UCuHHKbwC0TWjeqxbqdO-N_g",
+   "enabled": true,
+   "weight": 0.5,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "yt_曲博科技教室",
+   "name": "曲博科技教室",
+   "type": "youtube_rss",
+   "channel_id": "UCq8Xi8muhehxRMIK76I1jog",
+   "enabled": true,
+   "weight": 0.5,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "yt_電獺少女",
+   "name": "電獺少女",
+   "type": "youtube_rss",
+   "channel_id": "UCAr4MVsPBKjhg5eLDDpbDFg",
+   "enabled": true,
+   "weight": 0.5,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "ptt_stock",
+   "name": "PTT Stock",
+   "type": "ptt_atom",
+   "board": "Stock",
+   "enabled": true,
+   "weight": 0.7,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "ptt_tech_job",
+   "name": "PTT Tech_Job",
+   "type": "ptt_atom",
+   "board": "Tech_Job",
+   "enabled": true,
+   "weight": 0.5,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "ptt_gossiping",
+   "name": "PTT Gossiping",
+   "type": "ptt_atom",
+   "board": "Gossiping",
+   "enabled": true,
+   "weight": 0.5,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "ptt_finance",
+   "name": "PTT Finance",
+   "type": "ptt_atom",
+   "board": "Finance",
+   "enabled": true,
+   "weight": 0.5,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "ptt_mobilecomm",
+   "name": "PTT MobileComm",
+   "type": "ptt_atom",
+   "board": "MobileComm",
+   "enabled": true,
+   "weight": 0.4,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "ptt_pc_shopping",
+   "name": "PTT PC_Shopping",
+   "type": "ptt_atom",
+   "board": "PC_Shopping",
+   "enabled": true,
+   "weight": 0.4,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "ptt_soft_job",
+   "name": "PTT Soft_Job",
+   "type": "ptt_atom",
+   "board": "Soft_Job",
+   "enabled": true,
+   "weight": 0.4,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "ptt_salary",
+   "name": "PTT Salary",
+   "type": "ptt_atom",
+   "board": "Salary",
+   "enabled": true,
+   "weight": 0.4,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "ptt_creditcard",
+   "name": "PTT creditcard",
+   "type": "ptt_atom",
+   "board": "creditcard",
+   "enabled": true,
+   "weight": 0.4,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "ptt_car",
+   "name": "PTT car",
+   "type": "ptt_atom",
+   "board": "car",
+   "enabled": true,
+   "weight": 0.4,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "ptt_home_sale",
+   "name": "PTT home-sale",
+   "type": "ptt_atom",
+   "board": "home-sale",
+   "enabled": true,
+   "weight": 0.4,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "ptt_medstudent",
+   "name": "PTT medstudent",
+   "type": "ptt_atom",
+   "board": "medstudent",
+   "enabled": true,
+   "weight": 0.4,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "ptt_workinchina",
+   "name": "PTT WorkinChina",
+   "type": "ptt_atom",
+   "board": "WorkinChina",
+   "enabled": true,
+   "weight": 0.4,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "ptt_foreign_inv",
+   "name": "PTT Foreign_Inv",
+   "type": "ptt_atom",
+   "board": "Foreign_Inv",
+   "enabled": true,
+   "weight": 0.4,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "ptt_money",
+   "name": "PTT money",
+   "type": "ptt_atom",
+   "board": "money",
+   "enabled": true,
+   "weight": 0.4,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "ptt_bank_service",
+   "name": "PTT Bank_Service",
+   "type": "ptt_atom",
+   "board": "Bank_Service",
+   "enabled": true,
+   "weight": 0.4,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "ptt_insurance",
+   "name": "PTT Insurance",
+   "type": "ptt_atom",
+   "board": "Insurance",
+   "enabled": true,
+   "weight": 0.4,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "ptt_fund",
+   "name": "PTT Fund",
+   "type": "ptt_atom",
+   "board": "Fund",
+   "enabled": true,
+   "weight": 0.4,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "ptt_option",
+   "name": "PTT Option",
+   "type": "ptt_atom",
+   "board": "Option",
+   "enabled": true,
+   "weight": 0.4,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "ptt_broker",
+   "name": "PTT Broker",
+   "type": "ptt_atom",
+   "board": "Broker",
+   "enabled": true,
+   "weight": 0.4,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "ptt_ios",
+   "name": "PTT iOS",
+   "type": "ptt_atom",
+   "board": "iOS",
+   "enabled": true,
+   "weight": 0.4,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "ptt_nba",
+   "name": "PTT NBA",
+   "type": "ptt_atom",
+   "board": "NBA",
+   "enabled": true,
+   "weight": 0.4,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "ptt_baseball",
+   "name": "PTT Baseball",
+   "type": "ptt_atom",
+   "board": "Baseball",
+   "enabled": true,
+   "weight": 0.4,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "ptt_kaohsiung",
+   "name": "PTT Kaohsiung",
+   "type": "ptt_atom",
+   "board": "Kaohsiung",
+   "enabled": true,
+   "weight": 0.4,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "ptt_taichungbun",
+   "name": "PTT TaichungBun",
+   "type": "ptt_atom",
+   "board": "TaichungBun",
+   "enabled": true,
+   "weight": 0.4,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "ptt_taipei",
+   "name": "PTT Taipei",
+   "type": "ptt_atom",
+   "board": "Taipei",
+   "enabled": true,
+   "weight": 0.4,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "ptt_marriage",
+   "name": "PTT marriage",
+   "type": "ptt_atom",
+   "board": "marriage",
+   "enabled": true,
+   "weight": 0.4,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "ptt_babymother",
+   "name": "PTT BabyMother",
+   "type": "ptt_atom",
+   "board": "BabyMother",
+   "enabled": true,
+   "weight": 0.4,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "ptt_womentalk",
+   "name": "PTT WomenTalk",
+   "type": "ptt_atom",
+   "board": "WomenTalk",
+   "enabled": true,
+   "weight": 0.4,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "ptt_mentalk",
+   "name": "PTT MenTalk",
+   "type": "ptt_atom",
+   "board": "MenTalk",
+   "enabled": true,
+   "weight": 0.4,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "ptt_hatepolitics",
+   "name": "PTT HatePolitics",
+   "type": "ptt_atom",
+   "board": "HatePolitics",
+   "enabled": true,
+   "weight": 0.4,
+   "lang": "zh-TW"
+  },
+  {
+   "id": "cnbc_top",
+   "name": "CNBC Top",
+   "type": "rss",
+   "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
+   "enabled": true,
+   "weight": 0.8,
+   "lang": "en"
+  },
+  {
+   "id": "cnbc_finance",
+   "name": "CNBC Finance",
+   "type": "rss",
+   "url": "https://www.cnbc.com/id/10000664/device/rss/rss.html",
+   "enabled": true,
+   "weight": 0.8,
+   "lang": "en"
+  },
+  {
+   "id": "cnbc_tech",
+   "name": "CNBC Tech",
+   "type": "rss",
+   "url": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
+   "enabled": true,
+   "weight": 0.8,
+   "lang": "en"
+  },
+  {
+   "id": "cnbc_world",
+   "name": "CNBC World",
+   "type": "rss",
+   "url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+   "enabled": true,
+   "weight": 0.7,
+   "lang": "en"
+  },
+  {
+   "id": "cnbc_economy",
+   "name": "CNBC Economy",
+   "type": "rss",
+   "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
+   "enabled": true,
+   "weight": 0.7,
+   "lang": "en"
+  },
+  {
+   "id": "marketwatch",
+   "name": "MarketWatch Top",
+   "type": "rss",
+   "url": "http://feeds.marketwatch.com/marketwatch/topstories/",
+   "enabled": true,
+   "weight": 0.7,
+   "lang": "en"
+  },
+  {
+   "id": "seekingalpha",
+   "name": "Seeking Alpha",
+   "type": "rss",
+   "url": "https://seekingalpha.com/market_currents.xml",
+   "enabled": true,
+   "weight": 0.6,
+   "lang": "en"
+  },
+  {
+   "id": "investing",
+   "name": "Investing.com",
+   "type": "rss",
+   "url": "https://www.investing.com/rss/news.rss",
+   "enabled": true,
+   "weight": 0.6,
+   "lang": "en"
+  },
+  {
+   "id": "ft_home",
+   "name": "FT Home",
+   "type": "rss",
+   "url": "https://www.ft.com/?format=rss",
+   "enabled": true,
+   "weight": 0.8,
+   "lang": "en"
+  },
+  {
+   "id": "ft_markets",
+   "name": "FT Markets",
+   "type": "rss",
+   "url": "https://www.ft.com/markets?format=rss",
+   "enabled": true,
+   "weight": 0.8,
+   "lang": "en"
+  },
+  {
+   "id": "ft_tech",
+   "name": "FT Tech",
+   "type": "rss",
+   "url": "https://www.ft.com/technology?format=rss",
+   "enabled": true,
+   "weight": 0.8,
+   "lang": "en"
+  },
+  {
+   "id": "wsj_markets",
+   "name": "WSJ Markets",
+   "type": "rss",
+   "url": "https://feeds.a.dj.com/rss/RSSMarketsMain.xml",
+   "enabled": true,
+   "weight": 0.8,
+   "lang": "en"
+  },
+  {
+   "id": "wsj_tech",
+   "name": "WSJ Tech",
+   "type": "rss",
+   "url": "https://feeds.a.dj.com/rss/RSSWSJD.xml",
+   "enabled": true,
+   "weight": 0.8,
+   "lang": "en"
+  },
+  {
+   "id": "bloomberg_markets",
+   "name": "Bloomberg Markets",
+   "type": "rss",
+   "url": "https://feeds.bloomberg.com/markets/news.rss",
+   "enabled": true,
+   "weight": 0.8,
+   "lang": "en"
+  },
+  {
+   "id": "bloomberg_tech",
+   "name": "Bloomberg Tech",
+   "type": "rss",
+   "url": "https://feeds.bloomberg.com/technology/news.rss",
+   "enabled": true,
+   "weight": 0.8,
+   "lang": "en"
+  },
+  {
+   "id": "bloomberg_politics",
+   "name": "Bloomberg Politics",
+   "type": "rss",
+   "url": "https://feeds.bloomberg.com/politics/news.rss",
+   "enabled": true,
+   "weight": 0.7,
+   "lang": "en"
+  },
+  {
+   "id": "economist",
+   "name": "The Economist Finance",
+   "type": "rss",
+   "url": "https://www.economist.com/finance-and-economics/rss.xml",
+   "enabled": true,
+   "weight": 0.7,
+   "lang": "en"
+  },
+  {
+   "id": "bbc_business",
+   "name": "BBC Business",
+   "type": "rss",
+   "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+   "enabled": true,
+   "weight": 0.7,
+   "lang": "en"
+  },
+  {
+   "id": "bbc_tech",
+   "name": "BBC Tech",
+   "type": "rss",
+   "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+   "enabled": true,
+   "weight": 0.7,
+   "lang": "en"
+  },
+  {
+   "id": "guardian_business",
+   "name": "Guardian Business",
+   "type": "rss",
+   "url": "https://www.theguardian.com/uk/business/rss",
+   "enabled": true,
+   "weight": 0.7,
+   "lang": "en"
+  },
+  {
+   "id": "guardian_tech",
+   "name": "Guardian Tech",
+   "type": "rss",
+   "url": "https://www.theguardian.com/uk/technology/rss",
+   "enabled": true,
+   "weight": 0.7,
+   "lang": "en"
+  },
+  {
+   "id": "npr_business",
+   "name": "NPR Business",
+   "type": "rss",
+   "url": "https://feeds.npr.org/1006/rss.xml",
+   "enabled": true,
+   "weight": 0.6,
+   "lang": "en"
+  },
+  {
+   "id": "aljazeera",
+   "name": "Al Jazeera",
+   "type": "rss",
+   "url": "https://www.aljazeera.com/xml/rss/all.xml",
+   "enabled": true,
+   "weight": 0.6,
+   "lang": "en"
+  },
+  {
+   "id": "nikkei_asia",
+   "name": "Nikkei Asia",
+   "type": "rss",
+   "url": "https://asia.nikkei.com/rss/feed/nar",
+   "enabled": true,
+   "weight": 0.8,
+   "lang": "en"
+  },
+  {
+   "id": "scmp_business",
+   "name": "SCMP Business",
+   "type": "rss",
+   "url": "https://www.scmp.com/rss/91/feed",
+   "enabled": true,
+   "weight": 0.7,
+   "lang": "en"
+  },
+  {
+   "id": "scmp_tech",
+   "name": "SCMP Tech",
+   "type": "rss",
+   "url": "https://www.scmp.com/rss/36/feed",
+   "enabled": true,
+   "weight": 0.7,
+   "lang": "en"
+  },
+  {
+   "id": "fortune",
+   "name": "Fortune",
+   "type": "rss",
+   "url": "https://fortune.com/feed/",
+   "enabled": true,
+   "weight": 0.7,
+   "lang": "en"
+  },
+  {
+   "id": "forbes_business",
+   "name": "Forbes Business",
+   "type": "rss",
+   "url": "https://www.forbes.com/business/feed/",
+   "enabled": true,
+   "weight": 0.6,
+   "lang": "en"
+  },
+  {
+   "id": "businessinsider",
+   "name": "Business Insider",
+   "type": "rss",
+   "url": "https://feeds.businessinsider.com/custom/all",
+   "enabled": true,
+   "weight": 0.6,
+   "lang": "en"
+  },
+  {
+   "id": "techcrunch",
+   "name": "TechCrunch",
+   "type": "rss",
+   "url": "https://techcrunch.com/feed/",
+   "enabled": true,
+   "weight": 0.7,
+   "lang": "en"
+  },
+  {
+   "id": "theverge",
+   "name": "The Verge",
+   "type": "rss",
+   "url": "https://www.theverge.com/rss/index.xml",
+   "enabled": true,
+   "weight": 0.6,
+   "lang": "en"
+  },
+  {
+   "id": "arstechnica",
+   "name": "Ars Technica",
+   "type": "rss",
+   "url": "https://feeds.arstechnica.com/arstechnica/index",
+   "enabled": true,
+   "weight": 0.6,
+   "lang": "en"
+  },
+  {
+   "id": "hackernews",
+   "name": "Hacker News",
+   "type": "rss",
+   "url": "https://news.ycombinator.com/rss",
+   "enabled": true,
+   "weight": 0.5,
+   "lang": "en"
+  },
+  {
+   "id": "cointelegraph",
+   "name": "Cointelegraph",
+   "type": "rss",
+   "url": "https://cointelegraph.com/rss",
+   "enabled": true,
+   "weight": 0.5,
+   "lang": "en"
+  },
+  {
+   "id": "xueqiu_hots",
+   "name": "雪球熱門",
+   "type": "rss",
+   "url": "https://xueqiu.com/hots/topic/rss",
+   "enabled": true,
+   "weight": 0.5,
+   "lang": "zh-CN"
+  },
+  {
+   "id": "sina_finance",
+   "name": "新浪財經",
+   "type": "rss",
+   "url": "https://rss.sina.com.cn/roll/finance/hot_roll.xml",
+   "enabled": true,
+   "weight": 0.5,
+   "lang": "zh-CN"
+  },
+  {
+   "id": "tmtpost",
+   "name": "鈦媒體",
+   "type": "rss",
+   "url": "https://www.tmtpost.com/rss.xml",
+   "enabled": true,
+   "weight": 0.5,
+   "lang": "zh-CN"
+  }
+ ]
+}
