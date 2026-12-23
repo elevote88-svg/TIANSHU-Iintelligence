@@ -724,6 +724,15 @@
    "query": "site:x.com"
   },
   {
+   "id": "gns_reddit",
+   "name": "Google News：Reddit",
+   "type": "google_news",
+   "enabled": true,
+   "weight": 0.5,
+   "lang": "zh-TW",
+   "query": "site:reddit.com"
+  },
+  {
    "id": "gns_facebook",
    "name": "Google News：Facebook",
    "type": "google_news",

@@ -12,12 +12,12 @@
 
 ## 來源
 
-`sources.json` 內建 **188 個來源**（2026-12-23 全部實測 HTTP 200）：
+`sources.json` 內建 **189 個來源**（2026-12-23 全部實測 HTTP 200；`gns_reddit` 於 12/23 晚間補）：
 
 | 類型 | 數量 | 說明 |
 |---|---|---|
 | `rss` | 78 | 台灣財經／綜合／科技媒體、部落格、國際英文媒體（CNBC、FT、WSJ、Bloomberg、BBC、Guardian、Nikkei Asia、SCMP…）、中港（雪球、新浪財經、鈦媒體） |
-| `google_news` | 52 | 分類 RSS（台／英／日／星／港／中）、站台補漏 `site:` 27 家（工商時報、中時、數位時代、Mobile01、Dcard、Threads、X…）、關鍵字補漏 10 組 |
+| `google_news` | 53 | 分類 RSS（台／英／日／星／港／中）、站台補漏 `site:` 28 家（工商時報、中時、數位時代、Mobile01、Dcard、Threads、X、Reddit…）、關鍵字補漏 10 組 |
 | `ptt_atom` | 31 | PTT 各板 Atom（Stock、Tech_Job、Gossiping、Finance、Salary、creditcard、home-sale、Option…） |
 | `youtube_rss` | 24 | 新聞頻道 14、財經／科技評論 10（07 自己的清單，不與 04 的學習頻道共用資料） |
 | `api` | 3 | 鉅亨網 API（台股／頭條／美股） |
@@ -58,7 +58,7 @@ cargo build --release --locked
 
 ## 實測（2026-12-23）
 
-- 188 個來源一輪：**約 33 秒**（並行 6）、解析 **7,960 則**、首輪新增 **5,698 則**。
+- 189 個來源一輪：**約 33 秒**（並行 6）、解析 **7,960 則**、首輪新增 **5,698 則**（188 個時實測）。
 - 單一 RSS 平均約 17.7 KB（未壓縮傳輸）／約 35 條。
 - 首輪 181 來源成功、7 個 YouTube 頻道瞬時 503（重試後仍失敗；下輪會補上）。
 
@@ -71,7 +71,7 @@ src/feed.rs       RSS／Atom／RDF 解析（自寫 tokenizer）
 src/collect.rs    HTTP 抓取、重試、鉅亨 API、Doc 產生
 src/store.rs      data/*.jsonl 去重與附加、runs.jsonl
 src/util.rs       時間日期工具
-sources.json      來源清單（188）
+sources.json      來源清單（189）
 .github/workflows/collect.yml
 ```
 
