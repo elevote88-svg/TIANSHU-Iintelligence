@@ -1,1 +1,1 @@
-{"run_at":"2026-12-27T15:24:06Z","date":"2026-12-27","duration_ms":14206,"sources":189,"ok":185,"failed":4,"failed_ids":["abmedia: HTTP 403","mr_market: HTTP 403","rti: HTTP 403","substack_economist: HTTP 403"],"fetched":7917,"inserted":5720,"skipped":221}
+{"run_at":"2026-12-27T20:42:13Z","date":"2026-12-28","duration_ms":15893,"sources":189,"ok":185,"failed":4,"failed_ids":["abmedia: HTTP 403","mr_market: HTTP 403","rti: HTTP 403","substack_economist: HTTP 403"],"fetched":7901,"inserted":5700,"skipped":224}
